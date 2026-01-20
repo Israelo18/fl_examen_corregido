@@ -1,0 +1,23 @@
+import 'package:fl_examen_corregido/routes/app_routes.dart';
+import 'package:fl_examen_corregido/theme/app_theme.dart';
+import 'package:flutter/material.dart';
+import 'package:fl_examen_corregido/screens/screens.dart';
+
+void main() => runApp(const MyApp());
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      title: 'Iberia',
+      home: HomeScreen(),
+      initialRoute: AppRoutes.initialRoute,
+      routes: AppRoutes.getAppRoutes(),
+      onGenerateRoute: AppRoutes.onGenerateRoute,
+      theme: AppTheme.lightheme
+    );
+  }
+}
